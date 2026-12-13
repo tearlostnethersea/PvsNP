@@ -1,0 +1,51 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+mathlib v4.19.0
+6e0f943c539cbd371d73ad676ce9622bfcd31f0fc19205cb97905a9e727d3633  TokenFlow.lean
+903d6d209d67f946b4f4b95071cae3cae0439b938c90df5673997770406e02c3  ContinuousFlow.lean
+86e2485ab88bca416913fecc2c55971d6845fd6bc94a64958c8c41b11dbba18c  FixedPolicy.lean
+351857849ea42bea6945b51750aa12ce3a995a6c8c5200fd1c75edf7466ff3c7  PolicyReadout.lean
+2e1411bf428cdd496764f58194b40502e36cd038d0c027169c8c83a8c08600ac  AuditPolicy.lean
+48b3475d2ae923ea00af37e7e985a055dbcf8ecf0c6a26140bb1b6d4cbaf0afa  lakefile.toml
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+lean -DwarningAsError=true -o <build>/TokenFlow.olean TokenFlow.lean    PASS
+lean -DwarningAsError=true -o <build>/ContinuousFlow.olean ContinuousFlow.lean    PASS
+lean -DwarningAsError=true -o <build>/FixedPolicy.olean FixedPolicy.lean    PASS
+lean -DwarningAsError=true -o <build>/PolicyReadout.olean PolicyReadout.lean    PASS
+lean -DwarningAsError=true AuditPolicy.lean    PASS
+'FixedPolicy.Trial.dead_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.mass_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.sparse_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.sparse_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.sparse_restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.sparse_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.greedy_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.greedy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.copy_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.greedy_can_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.history_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Trial.certified_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.fail_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.fail_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.fail_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.fail_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.fail_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.block_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.block_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.blocks_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.blocks_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.enough_votes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedPolicy.Votes.necessary_votes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.weight_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.weight_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.law_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.next_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.floor_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.half_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolicyReadout.rounded_event' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -6,6 +6,12 @@
 
 正文研究如何合并路径、恢复证书和选取接受分支。第 10 节列出开放问题，附录 C 的定理 C.2 讨论如何从信号到达时差恢复两方向模型的方向概率。
 
+## 固定模型与方向选择
+
+[研究附稿](research/FixedPolicy.md) · [每位一次前向的读出算法](research/policy_readout.py) · [37 项审计](formal/policy-verification.txt) · [附稿、实现与证明包](paper/FixedPolicy-Lean.zip)
+
+若每步能读取二进制首选和固定的 $K$ 类标签，按已发生的偏离与接受次数更新读出概率，无需预知答案或增加单次生成的前向次数。对 $m$ 位历史，有限精度实现的命中率至少为最佳固定分组表的 $1/[2(m+1)^K]$。附稿还给出固定概率精度下的关键岔路判据，以及增加 token 后的多数读出界。
+
 ## Lean 形式化证明
 
 [定理与复核步骤](formal/README.md) · [证明源文件](formal/LightField.lean) · [公理审计](formal/Audit.lean) · [验证记录](formal/verification.txt) · [随文附件](paper/LightField-Lean.zip)
@@ -29,6 +35,26 @@
 [连续时空的构造与命中质量](formal/ContinuousFlow.md) · [局部 Lean 验证记录](formal/continuous-verification.txt) · [附稿与证明包](paper/ContinuousFlow-Lean.zip)
 
 在光滑的洛伦兹度量中，以同心球面读出离散符号，用全部正确区域的总光量衡量独立重启的成功率。附稿区分了全局纸笔证明与 15 项局部形式化结论。
+
+## 连续光域续稿与群系形成
+
+[连续光域续稿](formal/ContinuousFlowII.md) · [10 项审计](formal/continuous2-verification.txt) · [续稿与证明包](paper/ContinuousFlowII-Lean.zip)
+
+两层按顺序分别累加概率，若父映射单调且每个父节点的质量等于其子节点的质量和，则同一初始读数必选中相容的父子节点。区间内部仍可改变密度和分群。
+
+[光域何时必然分群？](paper/ClusterFormation.md) · [43 项审计](formal/clusters-verification.txt) · [工作稿、证明与算法包](paper/ClusterFormation-Lean.zip)
+
+在固定圆周读出和目标质量下，工作稿给出任意正阈值的最小命中群系数。Lean 已验证有序布局上的圆周分量下界，光滑达到构造为纸笔证明。[仿射读出笔记](research/AffineGaps.md)给出一类无需枚举目标即可计算该数值的算法。
+
+[逐格约束、计数归约与查询下界](research/FixedCells.md) · [有序布局证明](formal/ClusterBounds.lean) · [自适应查询证明](formal/QueryBound.lean)
+
+固定目标和验证器后，一类成功率恒为 $1/2$ 的采样器仍能使最小命中群系数等于满足赋值数加一。若只能查询局部条件概率，区分一个和两个群系需要指数级查询。给出公式源码时，后一界不适用。
+
+研究进展、验证步骤与待证事项见[交接文档](HANDOFF.md)。
+
+## 研究工具
+
+[算术张量几何（Arithmetic Tensor Geometry）](research/ArithmeticTensorGeometry.md) · 用第 5 节的相等性公式说明何时可以用张量下界分析路径合并，以及哪些结论仍需单独证明。
 
 ## 早期实验归档
 

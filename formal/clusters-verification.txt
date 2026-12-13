@@ -1,0 +1,55 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+mathlib v4.19.0
+c792b5de4f17f6c9c0247e1d15dde103df201635b040b77fb2c4df4c2dcbe28a  ClusterFormation.lean
+0b080d4f003c3e94f5afcc26ff100971620fbd97dcd21e33b0a34828f062c5ad  ClusterBounds.lean
+8fdeafb64fd152cb71294f0c097efb8358e044577d517c485a485934a0f48c81  QueryBound.lean
+e7588c859da332b099d318ba92f02e3182eb8de4690271704d33e56a0da2a45c  AuditClusters.lean
+48b3475d2ae923ea00af37e7e985a055dbcf8ecf0c6a26140bb1b6d4cbaf0afa  lakefile.toml
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+lean -DwarningAsError=true -o <build>/ClusterFormation.olean ClusterFormation.lean    PASS
+lean -DwarningAsError=true -o <build>/ClusterBounds.olean ClusterBounds.lean    PASS
+lean -DwarningAsError=true -o <build>/QueryBound.olean QueryBound.lean    PASS
+lean -DwarningAsError=true AuditClusters.lean    PASS
+'ClusterFormation.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.low_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.blocked_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.blocked_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.bridge_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.all_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.noise_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.collar_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.separation_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.background' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.equal_gap_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.split_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.blocked_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.blocked_of_cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.restricted_circle_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.circle_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.split_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.low_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.retained_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.shortest_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.shortest_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.sorted_eq_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.sorted_eq_affordable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.one_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.original_circle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.zero_on_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.peak_at_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.forced_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.fixed_cells_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.circuit_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.decode_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.fixed_target_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterFormation.relative_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterQuery.unqueried' depends on axioms: [propext, Quot.sound]
+'ClusterQuery.visited_le_steps' depends on axioms: [propext, Quot.sound]
+'ClusterQuery.singleton_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterQuery.expected_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClusterQuery.third_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

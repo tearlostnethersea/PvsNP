@@ -1,0 +1,46 @@
+import ClusterBounds
+import QueryBound
+
+#print axioms ClusterFormation.peak
+#print axioms ClusterFormation.bridge
+#print axioms ClusterFormation.low_point
+#print axioms ClusterFormation.blocked_iff
+#print axioms ClusterFormation.blocked_separate
+#print axioms ClusterFormation.bridge_budget
+#print axioms ClusterFormation.count_bound
+#print axioms ClusterFormation.all_blocked
+#print axioms ClusterFormation.plateau
+#print axioms ClusterFormation.threshold
+#print axioms ClusterFormation.noise_margin
+#print axioms ClusterFormation.coverage
+#print axioms ClusterFormation.collar_cost
+#print axioms ClusterFormation.separation_certificate
+#print axioms ClusterFormation.background
+#print axioms ClusterFormation.equal_gap_threshold
+#print axioms ClusterFormation.split_components
+#print axioms ClusterFormation.blocked_components
+#print axioms ClusterFormation.blocked_of_cold
+#print axioms ClusterFormation.restricted_circle_lower_bound
+#print axioms ClusterFormation.circle_lower_bound
+#print axioms ClusterFormation.split_lift
+#print axioms ClusterFormation.low_after
+#print axioms ClusterFormation.retained_components
+#print axioms ClusterFormation.shortest_spec
+#print axioms ClusterFormation.shortest_minimal
+#print axioms ClusterFormation.sorted_eq_subsets
+#print axioms ClusterFormation.sorted_eq_affordable
+#print axioms ClusterFormation.one_hit
+#print axioms ClusterFormation.original_circle_bound
+#print axioms ClusterFormation.zero_on_cell
+#print axioms ClusterFormation.peak_at_mean
+#print axioms ClusterFormation.forced_peak
+#print axioms ClusterFormation.fixed_cells_bound
+#print axioms ClusterFormation.circuit_optimum
+#print axioms ClusterFormation.decode_counts
+#print axioms ClusterFormation.fixed_target_gap
+#print axioms ClusterFormation.relative_test
+#print axioms ClusterQuery.unqueried
+#print axioms ClusterQuery.visited_le_steps
+#print axioms ClusterQuery.singleton_gap
+#print axioms ClusterQuery.expected_steps
+#print axioms ClusterQuery.third_bound
