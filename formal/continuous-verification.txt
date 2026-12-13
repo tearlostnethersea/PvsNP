@@ -1,0 +1,25 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+mathlib v4.19.0
+6e0f943c539cbd371d73ad676ce9622bfcd31f0fc19205cb97905a9e727d3633  TokenFlow.lean
+903d6d209d67f946b4f4b95071cae3cae0439b938c90df5673997770406e02c3  ContinuousFlow.lean
+c25cdb4e75602d01af8e83377fb4573a5235d9532a7dcce7083f323e338239b8  AuditContinuous.lean
+48b3475d2ae923ea00af37e7e985a055dbcf8ecf0c6a26140bb1b6d4cbaf0afa  lakefile.toml
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+lean -DwarningAsError=true -o <build>/TokenFlow.olean TokenFlow.lean    PASS
+lean -DwarningAsError=true -o <build>/ContinuousFlow.olean ContinuousFlow.lean    PASS
+lean -DwarningAsError=true AuditContinuous.lean    PASS
+'ContinuousFlow.label_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.null_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.stationary_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.invert_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.pulse_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.screen_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.recover_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.adequate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.inadequate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.profile_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.profile_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlow.clock_share' depends on axioms: [propext, Classical.choice, Quot.sound]

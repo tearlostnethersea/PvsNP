@@ -1,0 +1,15 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+mathlib v4.19.0
+6e0f943c539cbd371d73ad676ce9622bfcd31f0fc19205cb97905a9e727d3633  TokenFlow.lean
+903d6d209d67f946b4f4b95071cae3cae0439b938c90df5673997770406e02c3  ContinuousFlow.lean
+08d3fb46fa55632c9084324644f8c222fe13ccd27575fec986d7d5039bd36f6b  ContinuousFlowII.lean
+9a4eadb95aeb74a6f0e3f000ab933f7766d773ff4a40b185e4e3b6e9f91f7df2  AuditContinuousII.lean
+lean -DwarningAsError=true -o <build>/TokenFlow.olean TokenFlow.lean    PASS
+lean -DwarningAsError=true -o <build>/ContinuousFlow.olean ContinuousFlow.lean    PASS
+lean -DwarningAsError=true -o <build>/ContinuousFlowII.olean ContinuousFlowII.lean    PASS
+lean -DwarningAsError=true AuditContinuousII.lean    PASS
+'ContinuousFlowII.image_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlowII.image_length_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlowII.flat_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlowII.log_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContinuousFlowII.gap_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

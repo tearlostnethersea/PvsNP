@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>光量子随机游走 · P vs NP</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="walk.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+        <rect width="44" height="44" rx="13" fill="#123047"/>
+        <g fill="none" stroke="#59e4cd" stroke-width="1.6" transform="rotate(-35 22 22)">
+          <ellipse cx="22" cy="22" rx="17" ry="7"/>
+          <ellipse cx="22" cy="22" rx="7" ry="17"/>
+        </g>
+        <circle cx="22" cy="22" r="3.5" fill="#ffcc72"/>
+      </svg>
+      <div><div class="kicker">P vs NP　 /　随机程序实验</div><h1>光量子随机游走</h1></div>
+    </div>
+    <div class="controls">
+      <button id="reset" title="用当前种子从原点重新开始"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></svg>重置</button>
+      <button id="step"><svg viewBox="0 0 24 24"><path d="M5 4l11 8-11 8zM20 4v16"/></svg>单步</button>
+      <button class="primary" id="play"><svg viewBox="0 0 24 24" fill="currentColor"><path id="playIcon" d="M6 4l13 8-13 8z"/></svg><span id="playText">开始</span></button>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <section class="plot" aria-label="整数格点平面">
+      <div class="plotbar">
+        <div><span class="status" id="status">就绪</span><span class="stepno">第 <b id="count">0</b> 步</span></div>
+        <div class="zoom">
+          <button id="minus" aria-label="缩小">−</button>
+          <button id="fit" title="自动缩放至完整路径">全程</button>
+          <button id="plus" aria-label="放大">+</button>
+        </div>
+      </div>
+      <div class="viewport">
+        <canvas id="grid" aria-label="光量子从原点出发，沿整数格点移动的轨迹"></canvas>
+        <div id="tip" hidden></div>
+      </div>
+      <div class="legend">
+        <span><i class="light"></i>光量子</span>
+        <span><i class="line"></i>移动轨迹</span>
+        <span><i class="dot"></i>整数格点</span>
+        <span class="hint">指向格点查看概率</span>
+      </div>
+    </section>
+
+    <aside>
+      <section class="card info">
+        <div class="pair">
+          <div>当前位置<strong id="position">(0, 0)</strong></div>
+          <div>本步输出<strong id="bits">—</strong></div>
+        </div>
+        <div class="prob"><span>第一位为 1 的概率</span><b id="px"></b></div>
+        <div class="track"><div id="pxBar"></div></div>
+        <div class="prob"><span>第二位为 1 的概率</span><b id="py"></b></div>
+        <div class="track"><div id="pyBar"></div></div>
+        <div class="directions" aria-label="四方向等概率移动">
+          <span>← 25%</span><span>→ 25%</span><span>↑ 25%</span><span>↓ 25%</span>
+        </div>
+      </section>
+      <section class="card settings">
+        <h2>实验参数</h2>
+        <label for="speed">移动速度 <output id="rate"></output></label>
+        <input type="range" id="speed" min="1" max="30" value="4">
+        <label for="bias">偏向强度 <output id="strength"></output></label>
+        <input type="range" id="bias" min="0" max="1" step="0.05" value="0.8">
+        <div class="seedrow">
+          <label for="seed">随机种子</label>
+          <input type="number" min="0" max="4294967295" step="1" required id="seed">
+          <button id="randomize" title="随机生成新种子">换一组</button>
+        </div>
+        <p>更改偏向或种子将从原点重新开始。</p>
+      </section>
+    </aside>
+  </div>
+
+  <section class="card history">
+    <div class="row">
+      <h2>输出序列 <small id="length">0 位</small></h2>
+      <button id="save" disabled><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>导出 CSV</button>
+    </div>
+    <div id="stream"></div>
+    <div class="stats"><span>累计次数</span><div id="totals"></div></div>
+  </section>
+</main>
+</body>
+</html>

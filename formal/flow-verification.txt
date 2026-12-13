@@ -1,0 +1,34 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+mathlib v4.19.0
+aadcd4f7c656d2a85ef9940f91b9772f2adf2e3346d7d93adf7ee85710fd0688  AllDirections.lean
+219fe1787e91d05b3a42e28c08b43761cf74dff4f934274deeea57ad4528b71d  OpticalDistance.lean
+6e0f943c539cbd371d73ad676ce9622bfcd31f0fc19205cb97905a9e727d3633  TokenFlow.lean
+9a85d8738fb202ef13b7435aafef4e07cd4ff687bf6939c35421d8df67550c63  DirectionFlow.lean
+9eb79903264a7b957bed2718b1a254e1f79431b41c685e7fddf1dcf6babc6ced  AuditFlow.lean
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+48b3475d2ae923ea00af37e7e985a055dbcf8ecf0c6a26140bb1b6d4cbaf0afa  lakefile.toml
+lean -DwarningAsError=true -o <build>/TokenFlow.olean TokenFlow.lean    PASS
+lean -DwarningAsError=true -o <build>/DirectionFlow.olean DirectionFlow.lean    PASS
+lean -DwarningAsError=true AuditFlow.lean    PASS
+'TokenFlow.law_iff_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.offset_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.slot_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.slot_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.slot_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.slot_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.initial_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.unique_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.zero_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.region_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.mass_equals_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.at_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.first_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.phase_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.flow_from_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.field_to_tokens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.directional_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TokenFlow.directional_first_hit' depends on axioms: [propext, Classical.choice, Quot.sound]

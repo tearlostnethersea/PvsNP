@@ -1,0 +1,52 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+mathlib v4.19.0
+aadcd4f7c656d2a85ef9940f91b9772f2adf2e3346d7d93adf7ee85710fd0688  AllDirections.lean
+219fe1787e91d05b3a42e28c08b43761cf74dff4f934274deeea57ad4528b71d  OpticalDistance.lean
+dfd4845cac4a4aeafe78b127817a7298243364cc94cd07134eaa339192aa9efa  AuditDirections.lean
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+48b3475d2ae923ea00af37e7e985a055dbcf8ecf0c6a26140bb1b6d4cbaf0afa  lakefile.toml
+lean -DwarningAsError=true -o <build>/AllDirections.olean AllDirections.lean    PASS
+lean -DwarningAsError=true -o <build>/OpticalDistance.olean OpticalDistance.lean    PASS
+lean -DwarningAsError=true AuditDirections.lean    PASS
+'AllDirections.rankOne_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.rankOne_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.moment_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.next_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.dense_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.all_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.kernel_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.integrableObs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.avg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.law_identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.axes_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.dot_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.dot_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.reverse_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.kernel_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.probabilityCostGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.a_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.minorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.unit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.response_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.ray_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.ray_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.ray_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.ray_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.ray_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.travel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.travel_on_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.travel_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.directed_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.arrival_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.probabilityDistanceTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.cost_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.cost_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.clock_recovers_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.probabilityDistanceClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllDirections.antipodal_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
